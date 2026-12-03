@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Advanced Controls · Study workspace</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/guided.css">
+  <link rel="stylesheet" href="/vendor/katex.min.css">
+  <script defer src="/vendor/katex.min.js"></script>
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <svg class="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+    <symbol id="icon-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10H3Z"/><path d="M9 20v-7h6v7"/></symbol>
+    <symbol id="icon-book" viewBox="0 0 24 24"><path d="M12 5v16M3 4h5a4 4 0 0 1 4 2 4 4 0 0 1 4-2h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"/></symbol>
+    <symbol id="icon-pencil" viewBox="0 0 24 24"><path d="m15 4 5 5M4 20l1-6L16 3l5 5L10 19Z"/></symbol>
+    <symbol id="icon-folder" viewBox="0 0 24 24"><path d="M3 6h7l2 3h9v11H3Z"/></symbol>
+    <symbol id="icon-cap" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5ZM6 11v6c4 3 8 3 12 0v-6M22 9v8"/></symbol>
+    <symbol id="icon-award" viewBox="0 0 24 24"><path d="m8 14-2 8 6-3 6 3-2-8"/><circle cx="12" cy="8" r="6"/><path d="m9 8 2 2 4-4"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+    <symbol id="icon-moon" viewBox="0 0 24 24"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/></symbol>
+  </defs></svg>
+  <a class="skip" href="#main">Skip to content</a>
+  <aside class="rail">
+    <a class="brand" href="#home"><span class="brand-mark">A<span>c</span></span><span class="brand-name">Advanced <br>Controls</span></a>
+    <nav aria-label="Workspace">
+      <a href="#home"><svg class="icon"><use href="#icon-home"/></svg>Today</a>
+      <a href="#curriculum"><svg class="icon"><use href="#icon-book"/></svg>Learn</a>
+      <a href="#practice"><svg class="icon"><use href="#icon-pencil"/></svg>Practice</a>
+      <a href="#homework" class="plan-link">Homework problems</a>
+      <a href="#planner" class="plan-link">Study plan</a>
+      <details class="nav-group" id="resource-nav"><summary><svg class="icon"><use href="#icon-folder"/></svg>Resources</summary>
+        <a href="#sheet">Cheat Sheet</a><a href="#lab">Control Lab</a><a href="#videos">Video Library</a><a href="#tutor">AI tutor</a><a href="#sources">Course Updates</a>
+      </details>
+      <details class="nav-group" id="exam-nav"><summary><svg class="icon"><use href="#icon-cap"/></svg>Exam prep</summary>
+        <a href="#midterm">Midterm Mastery</a><a href="#exams">Practice Exams</a><a href="#intelligence">Exam Intelligence</a>
+      </details>
+    </nav>
+    <div class="rail-bottom"><a href="#journey" class="journey-link"><svg class="icon"><use href="#icon-award"/></svg>Your study journey<span id="rail-level">Level 1</span></a>
+      <div class="side-course"><strong>ME C231A / EE C220B</strong>UC Berkeley · Fall 2026</div>
+      <button id="theme" type="button" class="secondary"><svg class="icon"><use href="#icon-moon"/></svg>Switch theme</button>
+    </div>
+  </aside>
+  <main class="workspace"><header class="workspace-bar"><span id="page-location">ME C231A · Your study space</span><span id="countdown" class="countdown" title="Final exam: Wednesday, December 16, 2026, 3:00–6:00 PM Pacific"></span><a href="#sources" class="search-link">Search course material <svg class="icon"><use href="#icon-arrow"/></svg></a><a href="#journey" id="xp-chip" class="xp-chip">Level 1 · 0 XP</a></header>
+    <div id="main" tabindex="-1"><p role="status">Loading your study workspace…</p></div>
+  </main>
+  <div id="reward-toast" class="reward-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

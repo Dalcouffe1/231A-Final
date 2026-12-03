@@ -1,0 +1,7 @@
+# Interface design
+
+The user selected Guided study, prototype 1, on November 18, 2026. The main application uses its blue accent, light gray study canvas, white 214px navigation rail and compact grouped tools. Today prioritizes the planner's recommended next task, a short study queue, real course progress and three daily quests. Learn uses expandable course modules. Resources and Exam prep reveal their tools together. Mobile navigation wraps and closes tool groups after choosing a page.
+
+Source Sans 3 and Barlow are hosted locally with SIL licenses. Headings are compact sans serif, with spacious reading measures and restrained borders. The evening theme uses navy surfaces and pale blue actions. Preserve original source graphics on white. Original question excerpts open at full resolution. Retain visible keyboard focus, live status feedback and the four-page print layout.
+
+Study rewards use XP, experience levels, three daily quests, six achievements and a forgiving study streak. XP follows saved reviews and assessed work, capped by question or generated method per day. A first lesson review earns XP once; a later review can fulfill the daily quest and count toward activity without repeating that first-review award. The journey page explains rewards. Achievement feedback has one short entrance animation, disabled by reduced-motion preferences. Experience never substitutes for independent mastery.

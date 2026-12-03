@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "name": "Khan Academy",
+    "url": "https://www.khanacademy.org/math/algebra-home?t=classes",
+    "surface": "Official algebra course catalog (search-indexed public page)",
+    "observed": "The official indexed course lists numbered units and a total skill count before the unit titles.",
+    "adaptation": "Group the eleven navigation choices into numbered control-topic units with a compact skill count.",
+    "current_gap": "Equal sidebar links do not expose a unit hierarchy or scope at a glance.",
+    "access_note": "Direct math and algebra URLs returned no readable body; observation is limited to the official search-indexed catalog, not a live lesson."
+  },
+  {
+    "id": 2,
+    "name": "Brilliant",
+    "url": "https://brilliant.org/",
+    "surface": "Public homepage topic selector",
+    "observed": "The topic area presents buttons for Foundations, Algebra and Calculus, then expandable additional-topic buttons.",
+    "adaptation": "Use topic-family selectors with a compact expandable list of prerequisites.",
+    "current_gap": "The flat navigation gives each topic the same persistent visual weight.",
+    "access_note": "Courses URL exposed only a Topics heading; homepage was readable. No signed-in tutor session inspected."
+  },
+  {
+    "id": 3,
+    "name": "Quizlet",
+    "url": "https://help.quizlet.com/hc/en-ca/articles/360030988091-Studying-with-Flashcards",
+    "surface": "Official Flashcards web-mode instructions",
+    "observed": "The web instructions expose card flipping, previous/next arrows and optional Still learning versus Know sorting.",
+    "adaptation": "Give theorem recall one card, a reveal action, and a two-way confidence sort.",
+    "current_gap": "Local progress does not by itself distinguish recalled material from material still being learned.",
+    "access_note": "Feature page returned 403; official help documents interaction, not a personally tested study session."
+  },
+  {
+    "id": 4,
+    "name": "AnkiWeb / Anki",
+    "url": "https://docs.ankiweb.net/manual/studying",
+    "surface": "Official study manual with deck and overview screenshots",
+    "observed": "The documented deck list shows New, Learn and Due counts; a selected deck overview has a Study Now action.",
+    "adaptation": "Add a review queue with separate new, learning and due counts and one clear start action.",
+    "current_gap": "Completion progress does not explain which previously studied items need another attempt today.",
+    "access_note": "AnkiWeb about required JavaScript. Official desktop manual used as disclosed fallback; this is not a claim about authenticated AnkiWeb layout."
+  },
+  {
+    "id": 5,
+    "name": "RemNote",
+    "url": "https://www.remnote.com/",
+    "surface": "Public material-upload landing interface",
+    "observed": "The upload area accepts a dropped PDF or pasted YouTube/PDF/website link and places Flashcards, Practice Quizzes, Summary and Mastery Tracking together.",
+    "adaptation": "Place source ingestion beside the study modes generated from that source.",
+    "current_gap": "Upload and practice can feel like separate destinations without a source-to-output relationship.",
+    "access_note": "Public landing page inspected; no generated study set or authenticated workspace inspected."
+  },
+  {
+    "id": 6,
+    "name": "Knowt",
+    "url": "https://knowt.com/",
+    "surface": "Public upload and output selector",
+    "observed": "The upload area labels PDF, images, video, PowerPoint and live recording and shows Notebook, Flashcards and Exam Predictor & Path outputs.",
+    "adaptation": "Label supported source formats and show what each uploaded exam or lecture can become.",
+    "current_gap": "A generic upload flow can obscure supported materials and the next useful study action.",
+    "access_note": "Public landing interface; generated outputs were not created or verified."
+  },
+  {
+    "id": 7,
+    "name": "StudySmarter",
+    "url": "https://www.studysmarter.co.uk/",
+    "surface": "Public topic-entry demo",
+    "observed": "The entry panel combines a topic prompt, Upload a PDF/Paste notes/Record a lecture choices, and example-topic buttons.",
+    "adaptation": "Offer example starting prompts such as controllability, LQR and observer design alongside source import.",
+    "current_gap": "The overview begins with lesson navigation instead of an explicit starting prompt or quick diagnostic.",
+    "access_note": "Public demo text/interface inspected; opening the finished study set requires signup."
+  },
+  {
+    "id": 8,
+    "name": "CK-12",
+    "url": "https://help.ck12.org/hc/en-us/articles/202534394-How-to-Access-Reports",
+    "surface": "Official quiz/practice report guide",
+    "observed": "The guide specifies latest-attempt percentage beside an attempt-history graph, with skipped questions and time below it.",
+    "adaptation": "Give original-midterm practice an attempt summary with accuracy, skipped items, time and a retry action.",
+    "current_gap": "A single completion value hides whether performance improved between exam attempts.",
+    "access_note": "Student and FlexBook URLs were JavaScript-only; official help layout description used, not an authenticated report."
+  },
+  {
+    "id": 9,
+    "name": "StudyFetch",
+    "url": "https://www.studyfetch.com/",
+    "surface": "Public feature navigation",
+    "observed": "Feature navigation is divided into Organize, Learn, Practice & Test, and Customize groups.",
+    "adaptation": "Reduce the eleven equally weighted links to Learn, Practice and Review groups with secondary links beneath.",
+    "current_gap": "The sidebar does not distinguish planning, instruction and assessment tasks.",
+    "access_note": "Public navigation and feature tabs inspected; no authenticated study plan inspected."
+  },
+  {
+    "id": 10,
+    "name": "Gizmo",
+    "url": "https://gizmo.ai/",
+    "surface": "Public homepage navigation",
+    "observed": "Explore collects source-to-study links such as PDF to Flashcards, Notes to Flashcards and YouTube to Flashcards while Start learning remains a separate primary action.",
+    "adaptation": "Name tools by source and result, such as Midterm to practice set, while retaining one Start review action.",
+    "current_gap": "Equal topic links and utility links do not communicate a single primary study action.",
+    "access_note": "Public homepage inspected; quiz gameplay remained behind the app link."
+  },
+  {
+    "id": 11,
+    "name": "Memrise",
+    "url": "https://www.memrise.com/",
+    "surface": "Public interactive-method demonstration",
+    "observed": "A repeated phrase is presented in three numbered stages: Hear it, Learn it, and Copy it, with an example answer list in the middle stage.",
+    "adaptation": "Structure a control concept as Observe response, Predict behavior and Derive result using one consistent example.",
+    "current_gap": "Lesson rows alone do not communicate a repeatable learning sequence within each concept.",
+    "access_note": "Public demonstration inspected; microphone and logged-in learning were not exercised."
+  },
+  {
+    "id": 12,
+    "name": "Duolingo",
+    "url": "https://blog.duolingo.com/new-duolingo-home-screen-design/",
+    "surface": "Official product-design article with before/after screenshots",
+    "observed": "The illustrated path groups circular levels into units and mixes practice with new lessons rather than keeping review in a separate skill tree.",
+    "adaptation": "Offer a recommended exam-prep sequence that interleaves new concepts with short review steps.",
+    "current_gap": "The current sidebar makes the learner choose among eleven equal destinations without a recommended sequence.",
+    "access_note": "Homepage had no readable body. Official 2022 design article inspected; historical reference, not verification of the current logged-in product."
+  },
+  {
+    "id": 13,
+    "name": "Busuu",
+    "url": "https://www.busuu.com/",
+    "surface": "Public homepage feature panels",
+    "observed": "Separate panels pair labels with product images for exercise correction, checkpoint assessment, video flashcards and study plan.",
+    "adaptation": "Distinguish checkpoints from ordinary lessons with an assessment label and a next-step outcome.",
+    "current_gap": "Lesson and practice rows can appear structurally similar despite different purposes.",
+    "access_note": "Public feature imagery labels and page structure inspected; no private assessment opened."
+  },
+  {
+    "id": 14,
+    "name": "Babbel",
+    "url": "https://support.babbel.com/hc/en-us/articles/360037561672-Getting-started",
+    "surface": "Official getting-started guide with interface illustrations",
+    "observed": "The documented main view promotes a first lesson with Start Lesson while Practice/Explore houses supplemental tools.",
+    "adaptation": "Promote Continue lesson in the overview and collect optional reference tools under one secondary area.",
+    "current_gap": "Persistent equal-weight destinations dilute the immediate continue action.",
+    "access_note": "Homepage had a redirect loop; official help guide used. Documented workflow, not a signed-in dashboard test."
+  },
+  {
+    "id": 15,
+    "name": "LingQ",
+    "url": "https://www.lingq.com/en/",
+    "surface": "Public content-library preview",
+    "observed": "The content preview groups material into Entertainment, Culture, News, Lifestyle and Science with per-category lesson counts.",
+    "adaptation": "Group references by purpose such as derivations, examples and original exam sources and display item counts.",
+    "current_gap": "A flat source list makes it harder to estimate what is available before opening a category.",
+    "access_note": "Public homepage library preview inspected; no account library or reading session inspected."
+  },
+  {
+    "id": 16,
+    "name": "Coursera",
+    "url": "https://www.coursera.org/",
+    "surface": "Public course-discovery homepage",
+    "observed": "A What do you want to learn search field sits above separate New and popular and Explore categories sections.",
+    "adaptation": "Add search above topic rows and separate Continue studying from Browse topics.",
+    "current_gap": "The current static topic list has no direct find-by-concept entry point.",
+    "access_note": "Public discovery homepage inspected; authenticated course-player behavior not evaluated."
+  },
+  {
+    "id": 17,
+    "name": "edX",
+    "url": "https://www.edx.org/",
+    "surface": "Public top-course catalog",
+    "observed": "Explore top courses has subject buttons, with course entries showing institution and credential type.",
+    "adaptation": "Use subject filters and compact metadata such as source, difficulty and practice type on each study row.",
+    "current_gap": "Rows communicate titles more readily than the source and type of the learning activity.",
+    "access_note": "Public catalog inspected; enrolled learning interface not evaluated."
+  },
+  {
+    "id": 18,
+    "name": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/courses/6-241j-dynamic-systems-and-control-spring-2011/",
+    "surface": "Public Dynamic Systems and Control course",
+    "observed": "Browse Course Material separates Syllabus, Calendar, Readings, Open Textbook, Lecture Notes, Assignments and Exams, with a Download Course action.",
+    "adaptation": "Separate original source materials from guided lessons and practice while keeping a clear source download action.",
+    "current_gap": "The app can better expose provenance and resource type beside its integrated lessons.",
+    "access_note": "Public graduate-controls course inspected; resources are openly organized without an account."
+  },
+  {
+    "id": 19,
+    "name": "MIT Open Learning Library",
+    "url": "https://openlearning.mit.edu/courses-programs/open-learning-library",
+    "surface": "Public searchable course catalog",
+    "observed": "Search Courses is paired with department checkboxes and a list that includes course codes and instructors.",
+    "adaptation": "Combine concept search with filters for theory, worked examples, assessment and source course.",
+    "current_gap": "The sidebar is the main discovery mechanism and does not offer faceted resource finding.",
+    "access_note": "Assigned URL redirects to the official catalog; public catalog inspected, not the exercise player."
+  },
+  {
+    "id": 20,
+    "name": "Stanford Engineering Everywhere",
+    "url": "https://see.stanford.edu/Course/EE364A",
+    "surface": "Public Convex Optimization I course",
+    "observed": "Lecture Notes are listed as topic links paired with lecture numbers, above separate handout sections and an all-materials download.",
+    "adaptation": "Keep concise topic rows but add source lecture numbers and direct note/practice links.",
+    "current_gap": "Current rows can connect concepts to original teaching material more explicitly.",
+    "access_note": "Public course page inspected; no authentication required."
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "study",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "server.py",
+        "--port",
+        "18765"
+      ],
+      "port": 18765
+    },
+    {
+      "name": "study-test",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "server.py",
+        "--port",
+        "18790",
+        "--data-dir",
+        "C:/Users/dillo/AppData/Local/Temp/claude/b32abff5a7732ebd/9581019d-6222-4e21-adb3-95766201a834/scratchpad/testdata"
+      ],
+      "port": 18790
+    }
+  ]
+}

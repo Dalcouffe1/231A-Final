@@ -1,0 +1,7 @@
+pypdf>=5,<7
+pypdfium2>=4,<6
+Pillow>=10
+numpy>=1.26,<3
+
+# Optional: AI tutor (set ANTHROPIC_API_KEY before starting)
+# anthropic>=1

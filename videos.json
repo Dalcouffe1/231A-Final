@@ -1,0 +1,1282 @@
+[
+ {
+  "topics": [
+   "state-space"
+  ],
+  "module": "Modeling",
+  "title": "Introduction to State-Space Equations | State Space, Part 1",
+  "channel": "MATLAB",
+  "url": "https://www.youtube.com/watch?v=hpeKrMG-WP0",
+  "difficulty": "Foundation",
+  "value": "Builds state-space equations from physical systems and explains what the A, B, C, D matrices mean.",
+  "duration": "14:12",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "state-space",
+   "stability"
+  ],
+  "module": "Modeling",
+  "title": "Linear Systems [Control Bootcamp]",
+  "channel": "Steve Brunton",
+  "url": "https://www.youtube.com/watch?v=nyqJJdhReiA",
+  "difficulty": "Foundation",
+  "value": "Derives the solution x(t)=e^{At}x0 of linear state-space systems and links eigenvalues to behavior.",
+  "duration": "24:47",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "state-space"
+  ],
+  "module": "Modeling",
+  "title": "State Space Representation of Differential Equations",
+  "channel": "Christopher Lum",
+  "url": "https://www.youtube.com/watch?v=pXvAh1IOO4U",
+  "difficulty": "Foundation",
+  "value": "Long worked derivation converting higher-order ODEs into state-space form with several examples.",
+  "duration": "1:09:25",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "equilibria",
+   "state-space"
+  ],
+  "module": "Modeling",
+  "title": "Linearizing Around a Fixed Point [Control Bootcamp]",
+  "channel": "Steve Brunton",
+  "url": "https://www.youtube.com/watch?v=1YMTkELi3tE",
+  "difficulty": "Intermediate",
+  "value": "Finds fixed points of the pendulum and linearizes by hand via the Jacobian, then checks in MATLAB.",
+  "duration": "30:46",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "equilibria",
+   "stability"
+  ],
+  "module": "Modeling",
+  "title": "Linearizing Nonlinear Differential Equations Near a Fixed Point",
+  "channel": "Steve Brunton",
+  "url": "https://www.youtube.com/watch?v=RCWkzzLgwf0",
+  "difficulty": "Intermediate",
+  "value": "Jacobian linearization near fixed points and classifying their stability from the linearized eigenvalues.",
+  "duration": "23:28",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "equilibria"
+  ],
+  "module": "Modeling",
+  "title": "Numerically Linearizing a Dynamic System",
+  "channel": "Christopher Lum",
+  "url": "https://www.youtube.com/watch?v=1VmeijdM1qs",
+  "difficulty": "Intermediate",
+  "value": "Numerically computes equilibria (trim) and Jacobians for a nonlinear model, useful when hand linearization is impractical.",
+  "duration": "1:44:45",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "euler"
+  ],
+  "module": "Modeling",
+  "title": "Deriving Forward Euler and Backward/Implicit Euler Integration Schemes for Differential Equations",
+  "channel": "Steve Brunton",
+  "url": "https://www.youtube.com/watch?v=MstPeOTCVzQ",
+  "difficulty": "Intermediate",
+  "value": "Derives forward and backward Euler from Taylor series and compares their stability regions.",
+  "duration": "23:28",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "euler"
+  ],
+  "module": "Modeling",
+  "title": "6.3, 6.4 Forward Euler: Discretizing continuous time models",
+  "channel": "CBlissMath",
+  "url": "https://www.youtube.com/watch?v=8l7SXPNdUr8",
+  "difficulty": "Foundation",
+  "value": "Short worked example of forward-Euler discretization of a continuous-time model.",
+  "duration": "4:30",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "euler",
+   "zoh"
+  ],
+  "module": "Modeling",
+  "title": "Discrete control #2: Discretize! Going from continuous to discrete domain",
+  "channel": "Brian Douglas",
+  "url": "https://www.youtube.com/watch?v=rL_1oWrOplk",
+  "difficulty": "Intermediate",
+  "value": "Compares continuous-to-discrete mappings (Euler/rectangular, Tustin, zero-order hold) and their trade-offs.",
+  "duration": "24:35",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "zoh"
+  ],
+  "module": "Modeling",
+  "title": "Discrete control #3: Designing for the zero-order hold",
+  "channel": "Brian Douglas",
+  "url": "https://www.youtube.com/watch?v=yetLPW9sQaI",
+  "difficulty": "Intermediate",
+  "value": "Explains the zero-order hold's effect (delay, phase loss) and how to design around it.",
+  "duration": "13:07",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "zoh",
+   "state-space"
+  ],
+  "module": "Modeling",
+  "title": "Linear Systems: 13-Discretization of state-space systems",
+  "channel": "Professor Xu Chen",
+  "url": "https://www.youtube.com/watch?v=t1f_K5v9ZsE",
+  "difficulty": "Intermediate",
+  "value": "Graduate lecture deriving exact discrete A_d=e^{AT}, B_d from continuous A,B,C,D under ZOH.",
+  "duration": "16:48",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "stability"
+  ],
+  "module": "Modeling",
+  "title": "Stability and Eigenvalues [Control Bootcamp]",
+  "channel": "Steve Brunton",
+  "url": "https://www.youtube.com/watch?v=h7nJ6ZL4Lf0",
+  "difficulty": "Foundation",
+  "value": "Relates eigenvalues of A to stability for continuous and discrete-time linear systems.",
+  "duration": null,
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "stability"
+  ],
+  "module": "Modeling",
+  "title": "Stability and Eigenvalues: What does it mean to be a \"stable\" eigenvalue?",
+  "channel": "Steve Brunton",
+  "url": "https://www.youtube.com/watch?v=XXjoh8L1HkE",
+  "difficulty": "Foundation",
+  "value": "Explains stable eigenvalues: left half-plane in continuous time versus inside the unit circle in discrete time.",
+  "duration": "14:53",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "stability"
+  ],
+  "module": "Modeling",
+  "title": "ECE320 Lecture 8-2: Discrete-Time Systems Analysis - Stability, Settling Time",
+  "channel": "Rose-Hulman Online",
+  "url": "https://www.youtube.com/watch?v=uzH7Iw0mGT4",
+  "difficulty": "Foundation",
+  "value": "Discrete-time stability analysis via pole locations in the z-plane.",
+  "duration": "13:31",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "programs"
+  ],
+  "module": "Optimization",
+  "title": "What Is Mathematical Optimization?",
+  "channel": "Visually Explained",
+  "url": "https://www.youtube.com/watch?v=AM6BY4btj-M",
+  "difficulty": "Foundation",
+  "value": "Visual intro to the anatomy of an optimization problem: decision variables, objective, constraints, feasible set.",
+  "duration": null,
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "programs"
+  ],
+  "module": "Optimization",
+  "title": "Linear Programming (LP) (in 2 minutes)",
+  "channel": "Visually Explained",
+  "url": "https://www.youtube.com/watch?v=C0TTxV0n9OA",
+  "difficulty": "Foundation",
+  "value": "Two-minute geometric picture of an LP: polyhedral feasible set and optimum at a vertex.",
+  "duration": "2:37",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "programs"
+  ],
+  "module": "Optimization",
+  "title": "Overview of Quadratic Programming (QP)",
+  "channel": "Kody Powell",
+  "url": "https://www.youtube.com/watch?v=GZb9647X8sg",
+  "difficulty": "Foundation",
+  "value": "Shows how to formulate a quadratic program in standard form (H, f, A, b matrices).",
+  "duration": "18:50",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "programs",
+   "convexity"
+  ],
+  "module": "Optimization",
+  "title": "The Anatomy of an Optimization Problem",
+  "channel": "Steve Brunton",
+  "url": "https://www.youtube.com/watch?v=WK4p445iQzI",
+  "difficulty": "Foundation",
+  "value": "Breaks down objective, constraints and problem classes (LP, QP, convex vs nonconvex).",
+  "duration": "25:36",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "norms"
+  ],
+  "module": "Optimization",
+  "title": "Sparsity and the L1 Norm",
+  "channel": "Steve Brunton",
+  "url": "https://www.youtube.com/watch?v=76B5cMEZA4Y",
+  "difficulty": "Intermediate",
+  "value": "Geometric comparison of L1 and L2 norm balls and why L1 promotes sparse solutions.",
+  "duration": "10:59",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "norms"
+  ],
+  "module": "Optimization",
+  "title": "Vector Norms | L1 Norm |  L2 Norm | L∞ Norm (Minkowski Norm) | Explained with Examples",
+  "channel": "RoboSathi",
+  "url": "https://www.youtube.com/watch?v=7qt4h1qB8D8",
+  "difficulty": "Foundation",
+  "value": "Worked examples of L1, L2 and L-infinity norms, the norms used in MPC cost functions.",
+  "duration": "14:34",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "integer"
+  ],
+  "module": "Optimization",
+  "title": "Mixed Integer Linear Programming (MILP) Tutorial",
+  "channel": "APMonitor.com",
+  "url": "https://www.youtube.com/watch?v=i8WS6HlE8qM",
+  "difficulty": "Intermediate",
+  "value": "MILP tutorial with a worked example and solver code.",
+  "duration": "10:12",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "integer"
+  ],
+  "module": "Optimization",
+  "title": "Branch and Bound Algorithm Visually Explained",
+  "channel": "The Synthetic Mind",
+  "url": "https://www.youtube.com/watch?v=uCmGDXuEQic",
+  "difficulty": "Intermediate",
+  "value": "Visual walk-through of branch-and-bound, the core MILP solution method.",
+  "duration": "17:39",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "integer"
+  ],
+  "module": "Optimization",
+  "title": "Binary Variables and Logic Constraints in Linear Programming",
+  "channel": "DSCI300",
+  "url": "https://www.youtube.com/watch?v=kw6fsdVMJBI",
+  "difficulty": "Foundation",
+  "value": "Encodes logical conditions with binary variables in linear constraints (the modeling trick behind hybrid MPC).",
+  "duration": "8:08",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "integer",
+   "mpc"
+  ],
+  "module": "Receding Horizon Control",
+  "title": "Model Predictive Control with Mixed Integer Nonlinear Programming",
+  "channel": "APMonitor.com",
+  "url": "https://www.youtube.com/watch?v=yNeTF8_XSyw",
+  "difficulty": "Intermediate",
+  "value": "Sets up MPC with integer decision variables and solves it as a mixed-integer program.",
+  "duration": "13:40",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "convexity"
+  ],
+  "module": "Optimization",
+  "title": "Convexity 101 [Optimization Bootcamp]",
+  "channel": "Steve Brunton",
+  "url": "https://www.youtube.com/watch?v=9WXVgQFFsDI",
+  "difficulty": "Foundation",
+  "value": "Defines convex sets and functions and explains why convexity makes local optima global.",
+  "duration": "14:58",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "convexity"
+  ],
+  "module": "Optimization",
+  "title": "Convex Sets",
+  "channel": "Steve Brunton",
+  "url": "https://www.youtube.com/watch?v=eUhnyZ--kGY",
+  "difficulty": "Foundation",
+  "value": "Definitions and examples of convex sets (polyhedra, balls, intersections).",
+  "duration": "14:25",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "convexity"
+  ],
+  "module": "Optimization",
+  "title": "Lecture 3 | Convex Optimization I (Stanford)",
+  "channel": "Stanford",
+  "url": "https://www.youtube.com/watch?v=kcOodzDGV4c",
+  "difficulty": "Advanced",
+  "value": "Boyd's lecture on convex and concave functions and operations that preserve convexity.",
+  "duration": "1:17:14",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "convexity",
+   "duality"
+  ],
+  "module": "Optimization",
+  "title": "Convexity and The Principle of Duality",
+  "channel": "Visually Explained",
+  "url": "https://www.youtube.com/watch?v=d0CF3d5aEGc",
+  "difficulty": "Intermediate",
+  "value": "Visual explanation of convexity and Lagrangian duality, including the dual function as a lower bound.",
+  "duration": "10:04",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "kkt"
+  ],
+  "module": "Optimization",
+  "title": "The Karush–Kuhn–Tucker (KKT)  Conditions and the Interior Point Method for Convex Optimization",
+  "channel": "Visually Explained",
+  "url": "https://www.youtube.com/watch?v=uh1Dk68cfWs",
+  "difficulty": "Intermediate",
+  "value": "Derives KKT conditions geometrically (stationarity, complementary slackness) and connects them to interior point methods.",
+  "duration": "21:58",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "kkt"
+  ],
+  "module": "Optimization",
+  "title": "Understanding Lagrange Multipliers Visually",
+  "channel": "Serpentine Integral",
+  "url": "https://www.youtube.com/watch?v=5A39Ht9Wcu0",
+  "difficulty": "Foundation",
+  "value": "Geometric intuition for Lagrange multipliers: gradient alignment at a constrained optimum.",
+  "duration": "13:18",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "kkt"
+  ],
+  "module": "Optimization",
+  "title": "KKT Conditions with Inequality Constraints",
+  "channel": "APMonitor.com",
+  "url": "https://www.youtube.com/watch?v=JTTiELgMyuM",
+  "difficulty": "Foundation",
+  "value": "Short worked KKT example with inequality constraints.",
+  "duration": "5:00",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "duality"
+  ],
+  "module": "Optimization",
+  "title": "Lecture 8 | Convex Optimization I (Stanford)",
+  "channel": "Stanford",
+  "url": "https://www.youtube.com/watch?v=FJVmflArCXc",
+  "difficulty": "Advanced",
+  "value": "Boyd lecture introducing the Lagrangian, dual function, and dual problem.",
+  "duration": "1:16:30",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "duality",
+   "kkt"
+  ],
+  "module": "Optimization",
+  "title": "Lecture 9 | Convex Optimization I (Stanford)",
+  "channel": "Stanford",
+  "url": "https://www.youtube.com/watch?v=3Q9mMluX3Gw",
+  "difficulty": "Advanced",
+  "value": "Boyd continues duality: weak/strong duality and the resulting optimality conditions.",
+  "duration": "1:16:36",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "duality"
+  ],
+  "module": "Optimization",
+  "title": "Duality: Lagrangian and dual problem",
+  "channel": "Michel Bierlaire",
+  "url": "https://www.youtube.com/watch?v=4OifjG2kIJQ",
+  "difficulty": "Intermediate",
+  "value": "Concise derivation of the Lagrangian and the dual problem.",
+  "duration": "13:50",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "cftoc",
+   "batch"
+  ],
+  "module": "Optimal Control",
+  "title": "L3.2 - Discrete-time optimal control over a finite horizon as an optimization",
+  "channel": "aa4cc",
+  "url": "https://www.youtube.com/watch?v=1MHV-L4--lI",
+  "difficulty": "Intermediate",
+  "value": "Poses discrete-time finite-horizon optimal control as a single optimization (QP) over the input sequence.",
+  "duration": "15:44",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "batch",
+   "cftoc"
+  ],
+  "module": "Optimal Control",
+  "title": "Discrete-time finite-horizon linear-quadratic optimal control (Elimination of state sequence)",
+  "channel": "Pantelis Sopasakis",
+  "url": "https://www.youtube.com/watch?v=PZtoPwraXLo",
+  "difficulty": "Intermediate",
+  "value": "Batch approach: eliminates the state sequence to get a condensed QP in the inputs, worked step by step.",
+  "duration": "34:57",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "cftoc",
+   "kkt",
+   "batch"
+  ],
+  "module": "Optimal Control",
+  "title": "Discrete-time finite-horizon linear-quadratic optimal control (KKT conditions)",
+  "channel": "Pantelis Sopasakis",
+  "url": "https://www.youtube.com/watch?v=KobQ9gv3uqw",
+  "difficulty": "Advanced",
+  "value": "Solves finite-horizon LQ optimal control directly from its KKT system (sparse, non-condensed formulation).",
+  "duration": "33:17",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "cftoc",
+   "mpc"
+  ],
+  "module": "Receding Horizon Control",
+  "title": "Optimal Control (CMU 16-745) - Lecture 9: Convex Model-Predictive Control",
+  "channel": "MIT Robotic Exploration Lab",
+  "url": "https://www.youtube.com/watch?v=7aomMyPHKwI",
+  "difficulty": "Advanced",
+  "value": "CMU optimal control lecture formulating convex MPC as a QP and solving it in practice.",
+  "duration": "1:19:10",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "dp"
+  ],
+  "module": "Optimal Control",
+  "title": "Discrete-time finite-horizon optimal control (Dynamic Programming)",
+  "channel": "Pantelis Sopasakis",
+  "url": "https://www.youtube.com/watch?v=okj9Nk1ryxw",
+  "difficulty": "Intermediate",
+  "value": "Derives the dynamic programming recursion for discrete-time finite-horizon optimal control.",
+  "duration": "36:14",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "dp"
+  ],
+  "module": "Optimal Control",
+  "title": "L5.1 - Introduction to dynamic programming and its application to discrete-time optimal control",
+  "channel": "aa4cc",
+  "url": "https://www.youtube.com/watch?v=7qRCZ9_wfYI",
+  "difficulty": "Intermediate",
+  "value": "Introduces Bellman's principle of optimality and applies DP to discrete-time optimal control.",
+  "duration": "27:18",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "dp",
+   "lqr"
+  ],
+  "module": "Optimal Control",
+  "title": "Mini-Lecture 4 (Dynamic Programming and LQR) | MIT 6.832 (Underactuated Robotics), Spring 2021",
+  "channel": "underactuated",
+  "url": "https://www.youtube.com/watch?v=-NuT5d9hr1Q",
+  "difficulty": "Advanced",
+  "value": "Tedrake mini-lecture connecting dynamic programming and the value function to LQR.",
+  "duration": "35:06",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "lqr"
+  ],
+  "module": "Optimal Control",
+  "title": "L4.3 - Discrete-time LQ-optimal control - finite horizon, free final state",
+  "channel": "aa4cc",
+  "url": "https://www.youtube.com/watch?v=INdJDfZKCW0",
+  "difficulty": "Intermediate",
+  "value": "Discrete-time finite-horizon LQ with free final state, giving the backward Riccati recursion.",
+  "duration": "5:25",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "lqr"
+  ],
+  "module": "Optimal Control",
+  "title": "5: Discrete LQR derivation",
+  "channel": "Data, Control, and Mathematics",
+  "url": "https://www.youtube.com/watch?v=ghPKBjf07B4",
+  "difficulty": "Intermediate",
+  "value": "Short derivation of the discrete-time LQR gain and Riccati recursion.",
+  "duration": "6:27",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "lqr",
+   "infinite-lqr"
+  ],
+  "module": "Optimal Control",
+  "title": "What Is Linear Quadratic Regulator (LQR) Optimal Control? | State Space, Part 4",
+  "channel": "MATLAB",
+  "url": "https://www.youtube.com/watch?v=E_RDCFOlJx4",
+  "difficulty": "Foundation",
+  "value": "Intuition for the LQR cost, choosing Q and R, and the resulting state-feedback gain.",
+  "duration": "17:24",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "lqr",
+   "feedback"
+  ],
+  "module": "Optimal Control",
+  "title": "Linear Quadratic Regulator (LQR) Control for the Inverted Pendulum on a Cart [Control Bootcamp]",
+  "channel": "Steve Brunton",
+  "url": "https://www.youtube.com/watch?v=1_UobILf3cc",
+  "difficulty": "Foundation",
+  "value": "Designs an LQR state-feedback controller for the cart-pendulum and tunes Q and R in MATLAB.",
+  "duration": null,
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "infinite-lqr"
+  ],
+  "module": "Optimal Control",
+  "title": "L4.4 - Discrete-time LQ-optimal control - infinite horizon, algebraic Riccati equation",
+  "channel": "aa4cc",
+  "url": "https://www.youtube.com/watch?v=wLTx0HiK6G0",
+  "difficulty": "Intermediate",
+  "value": "Infinite-horizon discrete-time LQ: convergence of the Riccati recursion to the algebraic Riccati equation.",
+  "duration": "6:53",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "infinite-lqr"
+  ],
+  "module": "Optimal Control",
+  "title": "Infinite-horizon linear-quadratic optimal control",
+  "channel": "Pantelis Sopasakis",
+  "url": "https://www.youtube.com/watch?v=3fFqUAY_JC4",
+  "difficulty": "Intermediate",
+  "value": "Derives the infinite-horizon LQ controller and the DARE, with stability conditions.",
+  "duration": "17:24",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "infinite-lqr"
+  ],
+  "module": "Optimal Control",
+  "title": "Why the Riccati Equation Is important for LQR Control",
+  "channel": "MATLAB",
+  "url": "https://www.youtube.com/watch?v=ZktL3YjTbB4",
+  "difficulty": "Foundation",
+  "value": "Explains where the Riccati equation comes from and why it gives the optimal LQR gain.",
+  "duration": "14:30",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "infinite-lqr"
+  ],
+  "module": "Optimal Control",
+  "title": "Infinite-horizon Discrete-time LQ Optimal Control",
+  "channel": "Professor Xu Chen",
+  "url": "https://www.youtube.com/watch?v=oTUButZ5j5A",
+  "difficulty": "Advanced",
+  "value": "Graduate lecture on infinite-horizon discrete-time LQ: DARE, stabilizability and detectability conditions.",
+  "duration": "34:17",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "infinite-lqr",
+   "feedback",
+   "mpc-feasibility"
+  ],
+  "module": "Receding Horizon Control",
+  "title": "Constrained infinite-horizon optimal control",
+  "channel": "Pantelis Sopasakis",
+  "url": "https://www.youtube.com/watch?v=gZ6uFyiqj90",
+  "difficulty": "Advanced",
+  "value": "Constrained infinite-horizon optimal control and how it connects to finite-horizon MPC with terminal ingredients.",
+  "duration": "31:13",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "feedback"
+  ],
+  "module": "Optimal Control",
+  "title": "Pole Placement for the Inverted Pendulum on a Cart [Control Bootcamp]",
+  "channel": "Steve Brunton",
+  "url": "https://www.youtube.com/watch?v=M_jchYsTZvM",
+  "difficulty": "Foundation",
+  "value": "State feedback u=-Kx by pole placement on the cart-pendulum, the baseline before LQR and MPC.",
+  "duration": null,
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "mpc",
+   "feedback"
+  ],
+  "module": "Receding Horizon Control",
+  "title": "L3.3 Introduction to Model Predictive Control (MPC) - regulation",
+  "channel": "aa4cc",
+  "url": "https://www.youtube.com/watch?v=oMUtYZOgsng",
+  "difficulty": "Intermediate",
+  "value": "Receding-horizon regulation: re-solving the finite-horizon problem each step turns it into feedback.",
+  "duration": "6:24",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "mpc"
+  ],
+  "module": "Receding Horizon Control",
+  "title": "Model Predictive Control",
+  "channel": "Steve Brunton",
+  "url": "https://www.youtube.com/watch?v=YwodGM2eoy4",
+  "difficulty": "Foundation",
+  "value": "Overview of MPC: prediction horizon, re-optimization at each step, and handling constraints.",
+  "duration": "12:13",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "mpc"
+  ],
+  "module": "Receding Horizon Control",
+  "title": "Why Use Model Predictive Control? | Understanding MPC, Part 1",
+  "channel": "MATLAB",
+  "url": "https://www.youtube.com/watch?v=8U0xiOkDcmw",
+  "difficulty": "Foundation",
+  "value": "Motivates MPC: MIMO interaction, constraints, and preview.",
+  "duration": "4:51",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "mpc",
+   "feedback"
+  ],
+  "module": "Receding Horizon Control",
+  "title": "What is Model Predictive Control? | Understanding MPC, Part 2",
+  "channel": "MATLAB",
+  "url": "https://www.youtube.com/watch?v=cEWnixjNdzs",
+  "difficulty": "Foundation",
+  "value": "How MPC works: predict, optimize, apply the first input, repeat.",
+  "duration": "6:08",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "mpc",
+   "cftoc"
+  ],
+  "module": "Receding Horizon Control",
+  "title": "MPC from Basics to Learning-based Design (1/2)",
+  "channel": "Alberto Bemporad",
+  "url": "https://www.youtube.com/watch?v=CNwV5GbTEGM",
+  "difficulty": "Advanced",
+  "value": "Bemporad tutorial covering linear MPC formulation, QP solution, and practical design.",
+  "duration": "58:26",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "mpc-feasibility",
+   "invariance",
+   "lyapunov"
+  ],
+  "module": "Receding Horizon Control",
+  "title": "MPC Design: Constrained Linear Systems",
+  "channel": "Pantelis Sopasakis",
+  "url": "https://www.youtube.com/watch?v=zBRmri11pvo",
+  "difficulty": "Advanced",
+  "value": "Designs terminal cost Vf and terminal set Xf with a terminal control law to guarantee feasibility and stability.",
+  "duration": "36:43",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "mpc-feasibility"
+  ],
+  "module": "Receding Horizon Control",
+  "title": "Constrained Predictive Control 5_9 - dual-mode approaches - the regulation case",
+  "channel": "John Rossiter",
+  "url": "https://www.youtube.com/watch?v=-FgJerLxb_w",
+  "difficulty": "Intermediate",
+  "value": "Dual-mode MPC for regulation: terminal mode and why it guarantees recursive feasibility.",
+  "duration": "16:05",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "lyapunov",
+   "mpc-feasibility"
+  ],
+  "module": "Receding Horizon Control",
+  "title": "MPC Stability Theory (ELE8088)",
+  "channel": "Pantelis Sopasakis",
+  "url": "https://www.youtube.com/watch?v=O_Lw1mZTi_g",
+  "difficulty": "Advanced",
+  "value": "Proves MPC stability using the optimal cost as a Lyapunov function, with an example.",
+  "duration": "29:11",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "lyapunov"
+  ],
+  "module": "Modeling",
+  "title": "Lyapunov Theory for Discrete-Time Dynamic Systems",
+  "channel": "Professor Xu Chen",
+  "url": "https://www.youtube.com/watch?v=o-hOemCs2f8",
+  "difficulty": "Intermediate",
+  "value": "Lyapunov theory for discrete-time systems and the discrete Lyapunov equation.",
+  "duration": "6:26",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "lyapunov"
+  ],
+  "module": "Modeling",
+  "title": "A Visual Explanation of Lyapunov Stability",
+  "channel": "Prof Gio | Giordano Scarciotti",
+  "url": "https://www.youtube.com/watch?v=W8YpgG0KuOo",
+  "difficulty": "Foundation",
+  "value": "Visual explanation of Lyapunov stability and Lyapunov functions.",
+  "duration": "18:37",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "lyapunov",
+   "stability"
+  ],
+  "module": "Modeling",
+  "title": "Stability definitions",
+  "channel": "Pantelis Sopasakis",
+  "url": "https://www.youtube.com/watch?v=a40M6b8RPAs",
+  "difficulty": "Intermediate",
+  "value": "Formal stability definitions (Lyapunov, asymptotic, exponential) used in MPC proofs.",
+  "duration": "22:59",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "tracking"
+  ],
+  "module": "Receding Horizon Control",
+  "title": "L3.4 - Introduction to Model Predictive Control (MPC) - reference tracking",
+  "channel": "aa4cc",
+  "url": "https://www.youtube.com/watch?v=GnFaLl7qwco",
+  "difficulty": "Intermediate",
+  "value": "MPC for reference tracking: steady-state target computation and formulation in deviation variables.",
+  "duration": "17:13",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "tracking"
+  ],
+  "module": "Receding Horizon Control",
+  "title": "Predictive Control with tracking 6_1 - the feedforward term",
+  "channel": "John Rossiter",
+  "url": "https://www.youtube.com/watch?v=OQAxucgC6Ow",
+  "difficulty": "Intermediate",
+  "value": "The feedforward term in predictive control with tracking and how it removes offset.",
+  "duration": "10:07",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "tracking"
+  ],
+  "module": "Receding Horizon Control",
+  "title": "Offset-Free State Space MPC",
+  "channel": "NPTEL-NOC IITM",
+  "url": "https://www.youtube.com/watch?v=AKQgQ3nTX6w",
+  "difficulty": "Advanced",
+  "value": "Offset-free state-space MPC using disturbance models and estimation.",
+  "duration": "17:48",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "tracking",
+   "invariance"
+  ],
+  "module": "Receding Horizon Control",
+  "title": "Constrained Predictive Control 5_14 - efficient admissible set with varying targets",
+  "channel": "John Rossiter",
+  "url": "https://www.youtube.com/watch?v=LHMsPAKvaS4",
+  "difficulty": "Advanced",
+  "value": "Admissible (invariant) sets when the target changes over time in dual-mode MPC.",
+  "duration": "18:08",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "reachability"
+  ],
+  "module": "Modeling",
+  "title": "Controllability, Reachability, and Eigenvalue Placement [Control Bootcamp]",
+  "channel": "Steve Brunton",
+  "url": "https://www.youtube.com/watch?v=FLByezr38Ps",
+  "difficulty": "Intermediate",
+  "value": "Controllability, the reachable set, and eigenvalue placement for linear systems.",
+  "duration": "10:49",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "reachability"
+  ],
+  "module": "Modeling",
+  "title": "Controllability [Control Bootcamp]",
+  "channel": "Steve Brunton",
+  "url": "https://www.youtube.com/watch?v=u5Sv7YKAkt4",
+  "difficulty": "Intermediate",
+  "value": "Controllability matrix and rank test: which states can be reached with the given inputs.",
+  "duration": "32:30",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "invariance"
+  ],
+  "module": "Receding Horizon Control",
+  "title": "Constrained Predictive Control 5_8 - invariant sets",
+  "channel": "John Rossiter",
+  "url": "https://www.youtube.com/watch?v=m2kdevJugSI",
+  "difficulty": "Intermediate",
+  "value": "Invariant sets for constrained predictive control and how they are used as terminal constraints.",
+  "duration": "19:13",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "invariance"
+  ],
+  "module": "Receding Horizon Control",
+  "title": "MPC Design for Constrained Linear Systems: Ellipsoidal Invariant Sets",
+  "channel": "Pantelis Sopasakis",
+  "url": "https://www.youtube.com/watch?v=xCVPoKofaVQ",
+  "difficulty": "Intermediate",
+  "value": "Constructs ellipsoidal invariant sets as MPC terminal sets.",
+  "duration": "9:17",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "robust"
+  ],
+  "module": "Receding Horizon Control",
+  "title": "Robust and Stochastic MPC",
+  "channel": "Keerthi Chacko: Control and Optimization",
+  "url": "https://www.youtube.com/watch?v=g4lFWsOXy0Q",
+  "difficulty": "Intermediate",
+  "value": "Disturbances in MPC, integral action, and the foundations of robust and stochastic MPC.",
+  "duration": "10:59",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "robust"
+  ],
+  "module": "Receding Horizon Control",
+  "title": "A talk on Polytopic Tube MPC at ACC 2019, by Haimin Hu",
+  "channel": "Haimin Hu",
+  "url": "https://www.youtube.com/watch?v=6LpiRt8JjkE",
+  "difficulty": "Advanced",
+  "value": "Conference talk on polytopic tube MPC: tightened constraints and tubes around a nominal trajectory.",
+  "duration": "21:20",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "learning",
+   "robust"
+  ],
+  "module": "Receding Horizon Control",
+  "title": "Melanie Zeilinger: \"Learning-based Model Predictive Control - Towards Safe Learning in Control\"",
+  "channel": "Institute for Pure & Applied Mathematics (IPAM)",
+  "url": "https://www.youtube.com/watch?v=nO8r8XKlPgA",
+  "difficulty": "Advanced",
+  "value": "Zeilinger on learning-based MPC with safety guarantees (safe learning in control).",
+  "duration": "51:10",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "learning"
+  ],
+  "module": "Receding Horizon Control",
+  "title": "Francesco Borrelli: \"Sample-Based Learning Model Predictive Control\"",
+  "channel": "Institute for Pure & Applied Mathematics (IPAM)",
+  "url": "https://www.youtube.com/watch?v=ZFxmVDBYyDY",
+  "difficulty": "Advanced",
+  "value": "Borrelli explains sample-based Learning MPC: safe sets and terminal cost learned from past iterations.",
+  "duration": "47:42",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "learning"
+  ],
+  "module": "Receding Horizon Control",
+  "title": "[ICRA21 Autonomous Racing] - Ugo Rosolia (Caltech) - Learning to race using a predictive control",
+  "channel": "Madhur Behl",
+  "url": "https://www.youtube.com/watch?v=hC9FbAerr00",
+  "difficulty": "Advanced",
+  "value": "Rosolia on learning to race with LMPC, with experiments on iterative tasks.",
+  "duration": "18:36",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "learning"
+  ],
+  "module": "Receding Horizon Control",
+  "title": "Francesco Borrelli (UC Berkeley): \"Learning to Predict and Control\"",
+  "channel": "MIT Institute for Data, Systems, and Society",
+  "url": "https://www.youtube.com/watch?v=oxrpEGI7hhI",
+  "difficulty": "Advanced",
+  "value": "Borrelli talk on learning to predict and control: data-driven MPC.",
+  "duration": "27:27",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "learning",
+   "mpc"
+  ],
+  "module": "Receding Horizon Control",
+  "title": "MPC from Basics to Learning-based Design (2/2)",
+  "channel": "Alberto Bemporad",
+  "url": "https://www.youtube.com/watch?v=OQlPFP3vzi0",
+  "difficulty": "Advanced",
+  "value": "Second part of Bemporad's tutorial covering learning-based MPC design.",
+  "duration": "59:15",
+  "start": null,
+  "verified": "oembed"
+ },
+ {
+  "topics": [
+   "state-space",
+   "equilibria"
+  ],
+  "module": "Modeling",
+  "title": "Lecture 25: Control, Part 2",
+  "channel": "MIT OpenCourseWare",
+  "url": "https://ocw.mit.edu/courses/6-622-power-electronics-spring-2023/resources/mit6_622s23_lecture_25_mp4/",
+  "difficulty": "Intermediate",
+  "value": "Linearization of nonlinear averaged state-space models.",
+  "duration": null,
+  "start": null,
+  "verified": "earlier catalog (Codex session, Nov 18)"
+ },
+ {
+  "topics": [
+   "zoh",
+   "euler",
+   "state-space"
+  ],
+  "module": "Modeling",
+  "title": "Lecture 11 - Solution Via Laplace Transform And Matrix Exponential",
+  "channel": "Stephen Boyd · Stanford",
+  "url": "https://see.stanford.edu/Course/EE263/70",
+  "difficulty": "Intermediate",
+  "value": "Derive LTI solutions with the matrix exponential and examine the double integrator.",
+  "duration": null,
+  "start": null,
+  "verified": "earlier catalog (Codex session, Nov 18)"
+ },
+ {
+  "topics": [
+   "stability",
+   "equilibria",
+   "zoh"
+  ],
+  "module": "Modeling",
+  "title": "Lecture 12 - Time Transfer Property",
+  "channel": "Stephen Boyd · Stanford",
+  "url": "https://see.stanford.edu/Course/EE263/57",
+  "difficulty": "Intermediate",
+  "value": "Study continuous-time stability, modal behavior and invariant sets.",
+  "duration": null,
+  "start": null,
+  "verified": "earlier catalog (Codex session, Nov 18)"
+ },
+ {
+  "topics": [
+   "programs",
+   "norms",
+   "integer"
+  ],
+  "module": "Optimization",
+  "title": "Lecture 1 - Introduction",
+  "channel": "Stephen Boyd · Stanford",
+  "url": "https://see.stanford.edu/Course/EE364A/85",
+  "difficulty": "Foundation",
+  "value": "Recognize least-squares and linear programs through examples.",
+  "duration": null,
+  "start": null,
+  "verified": "earlier catalog (Codex session, Nov 18)"
+ },
+ {
+  "topics": [
+   "convexity",
+   "programs"
+  ],
+  "module": "Optimization",
+  "title": "Lecture 2 - Guest Lecturer: Jacob Mattingley",
+  "channel": "Stanford Engineering Everywhere",
+  "url": "https://see.stanford.edu/Course/EE364A/94",
+  "difficulty": "Intermediate",
+  "value": "Convex sets, polyhedra and operations that preserve convexity.",
+  "duration": null,
+  "start": null,
+  "verified": "earlier catalog (Codex session, Nov 18)"
+ },
+ {
+  "topics": [
+   "kkt",
+   "duality",
+   "norms"
+  ],
+  "module": "Optimization",
+  "title": "Lecture 8 - Lagrangian",
+  "channel": "Stephen Boyd · Stanford",
+  "url": "https://see.stanford.edu/Course/EE364A/82",
+  "difficulty": "Advanced",
+  "value": "Lagrangian duality and lower bounds.",
+  "duration": null,
+  "start": null,
+  "verified": "earlier catalog (Codex session, Nov 18)"
+ },
+ {
+  "topics": [
+   "kkt",
+   "duality",
+   "convexity"
+  ],
+  "module": "Optimization",
+  "title": "Lecture 9 - Complementary Slackness",
+  "channel": "Stephen Boyd · Stanford",
+  "url": "https://see.stanford.edu/Course/EE364A/83",
+  "difficulty": "Advanced",
+  "value": "KKT conditions and perturbation sensitivity.",
+  "duration": null,
+  "start": null,
+  "verified": "earlier catalog (Codex session, Nov 18)"
+ },
+ {
+  "topics": [
+   "cftoc",
+   "batch",
+   "feedback"
+  ],
+  "module": "Optimal Control",
+  "title": "Lecture 3: Optimal Control of the Double Integrator",
+  "channel": "Russell Tedrake · MIT OpenCourseWare",
+  "url": "https://ocw.mit.edu/courses/6-832-underactuated-robotics-spring-2009/resources/lecture-3-optimal-control-of-the-double-integrator/",
+  "difficulty": "Intermediate",
+  "value": "Develop an optimal-control solution for a physical two-state model.",
+  "duration": null,
+  "start": null,
+  "verified": "earlier catalog (Codex session, Nov 18)"
+ },
+ {
+  "topics": [
+   "dp",
+   "lqr",
+   "cftoc"
+  ],
+  "module": "Optimal Control",
+  "title": "Lecture 5: Numerical Optimal Control (Dynamic Programming)",
+  "channel": "Russell Tedrake · MIT OpenCourseWare",
+  "url": "https://ocw.mit.edu/courses/6-832-underactuated-robotics-spring-2009/resources/lecture-5-numerical-optimal-control-dynamic-programming/",
+  "difficulty": "Intermediate",
+  "value": "Calculate a numerical solution using dynamic programming.",
+  "duration": null,
+  "start": null,
+  "verified": "earlier catalog (Codex session, Nov 18)"
+ },
+ {
+  "topics": [
+   "lqr",
+   "infinite-lqr",
+   "feedback"
+  ],
+  "module": "Optimal Control",
+  "title": "Lecture 10: Trajectory Stabilization and Iterative Linear Quadratic Regulator",
+  "channel": "Russell Tedrake · MIT OpenCourseWare",
+  "url": "https://www.youtube.com/watch?v=xwgIkdBQku4",
+  "difficulty": "Advanced",
+  "value": "Extend LQR ideas to trajectory stabilization and iterative LQR.",
+  "duration": null,
+  "start": null,
+  "verified": "earlier catalog (Codex session, Nov 18)"
+ },
+ {
+  "topics": [
+   "reachability",
+   "invariance"
+  ],
+  "module": "Receding Horizon Control",
+  "title": "Lecture 20 - Continuous-Time Reachability",
+  "channel": "Stephen Boyd · Stanford",
+  "url": "https://see.stanford.edu/Course/EE263/63",
+  "difficulty": "Advanced",
+  "value": "Study unconstrained continuous-time reachability before applying constrained predecessor operators.",
+  "duration": null,
+  "start": null,
+  "verified": "earlier catalog (Codex session, Nov 18)"
+ }
+]

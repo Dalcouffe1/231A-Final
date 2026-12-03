@@ -1,0 +1,12 @@
+[
+  {"id":21,"name":"OpenStax","url":"https://openstax.org/books/calculus-volume-1/pages/1-introduction"},
+  {"id":22,"name":"Mathematics LibreTexts","url":"https://math.libretexts.org/"},
+  {"id":23,"name":"Mathigon","url":"https://mathigon.org/"},
+  {"id":24,"name":"Desmos","url":"https://www.desmos.com/calculator"},
+  {"id":25,"name":"GeoGebra","url":"https://www.geogebra.org/calculator"},
+  {"id":26,"name":"Paul’s Online Notes","url":"https://tutorial.math.lamar.edu/Classes/DE/DE.aspx"},
+  {"id":27,"name":"Math Insight","url":"https://mathinsight.org/"},
+  {"id":28,"name":"BetterExplained","url":"https://betterexplained.com/"},
+  {"id":29,"name":"3Blue1Brown","url":"https://www.3blue1brown.com/"},
+  {"id":30,"name":"Seeing Theory","url":"https://seeing-theory.brown.edu/"}
+]
