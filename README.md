@@ -2,6 +2,25 @@
 
 A local Windows app for UC Berkeley ME C231A / EE C220B. SQLite stores original course documents, their searchable text, and your midterm attempts. Studying and importing course files work without an API key. Video playback uses external sites.
 
+## First-time setup (cloning from GitHub)
+
+Everything runs on your own computer, and your progress (attempts, mastery, XP, streaks) is saved only in your copy's `data/` folder. Nobody else can see it, and it never goes back to GitHub.
+
+1. **Install Python 3.10 or newer** from [python.org](https://www.python.org/downloads/). On Windows, tick "Add python.exe to PATH" during install.
+2. **Get the code:** `git clone https://github.com/Dalcouffe1/231A-Final.git`, or use Code → Download ZIP on GitHub and unzip it.
+3. **Install the packages** from a terminal in that folder:
+
+   ```powershell
+   python -m venv .venv
+   .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+   ```
+
+   On Mac/Linux: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt`.
+4. **Start it.** On Windows, double-click `Start Study App.bat`. On Mac/Linux, run `.venv/bin/python server.py` and open <http://127.0.0.1:18765/>.
+5. **Import the course files (once).** The repository doesn't include the professor's course materials. Download the course files export (`.zip`) from bCourses, then upload it in the app under **Course Updates**. Indexing takes a few minutes. Until you do this, the questions, lessons, variations and videos work, but the scanned midterm pages, homework problems, lab worksheets, search and parts of the mock final are empty.
+
+The optional AI tutor needs your own Anthropic API key (see below). The Desktop shortcut mentioned under "Start it" isn't created for you; use the `.bat` file instead.
+
 ## Start it
 
 **Double-click `Start Study App.bat`** in this folder, or the **Advanced Controls Study** shortcut on your Desktop. It starts the server in a minimized window (or reuses one that is already running) and opens the app in your browser. Close the minimized Python window to stop it.
